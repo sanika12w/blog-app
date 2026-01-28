@@ -1,0 +1,28 @@
+/* =========================
+   DESIGN SYSTEM
+========================= */
+:root {
+  --primary: #2563eb;
+  --text-dark: #111827;
+  --text-light: #6b7280;
+  --bg-light: #f9fafb;
+  --border: #e5e7eb;
+  --radius: 12px;
+}
+
+body {
+  background: var(--bg-light);
+  color: var(--text-dark);
+  font-family: "Inter", "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+
+.btn-primary {
+  background: var(--primary);
+  border: none;
+  border-radius: 10px;
+}
+
+.btn-outline-primary {
+  border-radius: 10px;
+}
